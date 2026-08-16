@@ -1,0 +1,1 @@
+vless://c5a10bbe-62ea-4372-80e1-ea91621d424b@gr1.eorvexo.ir:5050?encryption=none&security=none&type=tcp&headerType=http&host=updates.cdn-apple.com&path=%2F#Venus%20Vpn%20Test
